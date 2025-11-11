@@ -16,11 +16,6 @@ C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Mov
 C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\MvcMovie.sourcelink.json
 C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\staticwebassets.development.json
-C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\staticwebassets\msbuild.MvcMovie.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\staticwebassets\msbuild.build.MvcMovie.props
-C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MvcMovie.props
-C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MvcMovie.props
-C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\staticwebassets.pack.json
 C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\scopedcss\bundle\MvcMovie.styles.css
 C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\scopedcss\projectbundle\MvcMovie.bundle.scp.css
@@ -29,3 +24,10 @@ C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Mov
 C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\MvcMovie.pdb
 C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\MvcMovie.genruntimeconfig.cache
 C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\ref\MvcMovie.dll
+C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\bin\Debug\net8.0\MvcMovie.staticwebassets.endpoints.json
+C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\LENOVO\Documents\CSE325.001 NET Software Development\Bisi-Rodriquez-Movies\obj\Debug\net8.0\staticwebassets.build.endpoints.json
